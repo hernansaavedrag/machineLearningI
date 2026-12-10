@@ -11,7 +11,7 @@ Machine Learning supervisado y metodología KDD.
 ## Integrantes
 
 - Hernán Saavedra
-- Lenin Salas
+- Lenin Morales
 - Rodrigo Gómez
 
 ## Dataset
