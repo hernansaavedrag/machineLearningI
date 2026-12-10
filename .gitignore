@@ -32,3 +32,6 @@ Thumbs.db
 # Datos procesados
 data/processed/*
 !data/processed/.gitkeep
+
+# Dataset original
+data/raw/*.csv
