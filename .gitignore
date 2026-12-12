@@ -35,3 +35,6 @@ data/processed/*
 
 # Dataset original
 data/raw/*.csv
+
+# Archivos temporales de revision
+revision_temporal/

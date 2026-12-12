@@ -106,9 +106,9 @@ genera con `F1/figuras/crear_diagrama_kdd.py`.
 | Etapa KDD | Qué se hace en el proyecto | Función del modelo de ML | Fase |
 |---|---|---|---|
 | 1. Selección | Se elige IBM HR Analytics (1.470 × 35) y se define `Attrition` como objetivo. | Define qué datos se necesitan: una etiqueta para cada caso y predictores conocidos antes del egreso. | F1 |
-| 2. Preprocesamiento | Se verifica la calidad (0 nulos, 0 duplicados) y se excluyen el identificador y las 3 columnas constantes. | Exige datos completos y consistentes; un identificador o una constante no aportan patrones generalizables. | F1–F2 |
-| 3. Transformación | Se codifican las 7 categóricas, se escalan las numéricas y se separan entrenamiento y prueba con estratificación. | Adapta las variables a lo que cada algoritmo admite (k-NN, SVM y redes son sensibles a la escala) y evita aprender de los datos de prueba. | F2 |
-| 4. Minería de datos | Se entrenan y comparan clasificadores: regresión logística, k-NN, árboles de decisión, SVM, Naive Bayes y redes neuronales superficiales. | Aprende *f*(X) a partir de ejemplos etiquetados y estima P(Attrition = Yes \| X). | F2–F3 |
+| 2. Preprocesamiento | Se verifica la calidad (0 nulos, 0 duplicados) y se identifican el identificador y las 3 columnas constantes para su posterior exclusión. | Exige datos completos y consistentes; un identificador o una constante no aportan patrones generalizables. | F1–F2 |
+| 3. Transformación | Se realiza una partición estratificada y se preparan las variables categóricas y numéricas. El escalamiento se aplica cuando corresponde y las transformaciones se ajustan solo con datos de entrenamiento. | Adapta las variables a lo que cada algoritmo admite (k-NN, SVM y redes son sensibles a la escala) y evita aprender de los datos de prueba. | F2 |
+| 4. Minería de datos | Se entrenarán y compararán clasificadores supervisados de clasificación binaria, cuya selección definitiva se realizará en las fases posteriores. | Aprende patrones a partir de ejemplos etiquetados y, cuando corresponde, estima P(Attrition = Yes \| X). | F3 |
 | 5. Interpretación y evaluación | Se evalúa con *recall*, precisión, F1, ROC-AUC, matriz de confusión y validación cruzada; se interpretan los factores asociados. | Sus aciertos, errores y variables influyentes se traducen en conocimiento para la gestión de personas. | F3–F4 |
 
 Las fases indicadas corresponden a la planificación del proyecto y a las
@@ -223,3 +223,15 @@ notebook.
 
 El programa del curso cita a Géron con año 2019 y 2.ª edición de 2022; para el
 informe se recomienda unificar la edición efectivamente consultada.
+
+
+### Nota de integración metodológica
+
+La distribución de las actividades entre las fases
+F2, F3 y F4 es preliminar y podrá ajustarse según
+las instrucciones académicas correspondientes.
+
+En F1 se identificaron tres variables constantes,
+un identificador y 30 predictores candidatos,
+sin eliminar columnas del dataset original ni
+entrenar modelos predictivos.

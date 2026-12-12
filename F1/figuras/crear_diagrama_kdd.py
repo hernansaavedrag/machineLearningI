@@ -36,25 +36,25 @@ ETAPAS = [
     {
         "nombre": "2. Preprocesamiento",
         "fase": "F1–F2",
-        "proyecto": "0 nulos, 0 duplicados.\nExcluir el ID\n(EmployeeNumber) y\n3 columnas constantes.",
+        "proyecto": "0 nulos, 0 duplicados.\nIdentificar el ID y\n3 columnas constantes.\nDepuración en F2.",
         "modelo": "Exige datos completos\ny consistentes;\nlas columnas sin\nvariación no aportan.",
     },
     {
         "nombre": "3. Transformación",
         "fase": "F2",
-        "proyecto": "Codificar 7 categóricas,\nescalar numéricas y\npartir en entrenamiento\ny prueba estratificados.",
+        "proyecto": "Partición estratificada.\nCodificar variables y\nescalar si corresponde.\nAjustar en entrenamiento.",
         "modelo": "Adapta las variables\na lo que cada algoritmo\nadmite, sin aprender\nde los datos de prueba.",
     },
     {
         "nombre": "4. Minería de datos",
-        "fase": "F2–F3",
-        "proyecto": "Entrenar y comparar\nclasificadores: logística,\nk-NN, árboles, SVM,\nNaive Bayes, redes.",
-        "modelo": "Aprende f(X) con\nejemplos etiquetados\ny estima\nP(Attrition = Yes | X).",
+        "fase": "F3",
+        "proyecto": "Entrenar y comparar\nclasificadores binarios.\nSelección de algoritmos\nen fases posteriores.",
+        "modelo": "Aprende patrones con\nejemplos etiquetados.\nEstima probabilidades\ncuando corresponde.",
     },
     {
         "nombre": "5. Interpretación\ny evaluación",
         "fase": "F3–F4",
-        "proyecto": "Recall, precisión, F1,\nROC-AUC y validación\ncruzada (clase\nminoritaria: 16,12 %).",
+        "proyecto": "Recall, precisión, F1,\nROC-AUC y PR-AUC.\nClase minoritaria:\n16,12 %.",
         "modelo": "Errores y factores del\nmodelo se traducen en\nconocimiento útil para\ngestión de personas.",
     },
 ]
