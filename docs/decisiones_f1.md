@@ -17,3 +17,55 @@
 | D13 | Documentar la fuente del dataset | Facilita su recuperación y reconoce su procedencia | data/README.md |
 | D14 | Limitar el alcance a fines académicos | El conjunto de datos corresponde a información ficticia | Informe F1 |
 | D15 | Mantener el CSV fuera del repositorio por ahora | Pendiente de revisión completa de las condiciones de redistribución | .gitignore |
+
+## Decisiones de integración
+
+### D16. Unificación de objetivos
+
+Se establece una única pregunta analítica y un objetivo
+general común para el informe y el notebook, diferenciando
+los objetivos del proyecto de los objetivos operativos de F1.
+
+### D17. Predictores candidatos
+
+Se identifican 30 predictores candidatos, tres variables
+constantes, un identificador y una variable objetivo.
+La selección definitiva se realizará posteriormente.
+
+### D18. Prevención de fuga de datos
+
+Las transformaciones y estrategias de remuestreo deberán
+ajustarse exclusivamente utilizando datos de entrenamiento.
+
+### D19. Distribución metodológica KDD
+
+Se establece preliminarmente la siguiente distribución:
+
+- Selección: F1.
+- Preprocesamiento: F1-F2.
+- Transformación: F2.
+- Minería de datos: F3.
+- Interpretación y evaluación: F3-F4.
+
+Esta distribución podrá ajustarse a las instrucciones
+académicas de las siguientes fases.
+
+### D20. Selección de algoritmos
+
+No se establece todavía un algoritmo definitivo.
+Su selección, entrenamiento y comparación se realizarán
+en las fases posteriores.
+
+### D21. Validación reproducible
+
+El notebook integrado fue ejecutado mediante nbconvert,
+obteniendo 18 celdas, 7 celdas de código y cero errores.
+
+### D22. Consolidación bibliográfica
+
+Se unifican las referencias aportadas por los integrantes,
+distinguiendo material docente, documentación técnica,
+fuentes académicas y fuente del conjunto de datos.
+
+Se excluyen temporalmente referencias cuya edición
+o procedencia no ha sido confirmada.

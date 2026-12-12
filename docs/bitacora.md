@@ -17,3 +17,12 @@
 | 10-12-2026 | Hernán Saavedra | Definición conceptual | Se elaboraron la introducción, problemática, pregunta analítica, objetivos, alcance y limitaciones. |
 | 10-12-2026 | Hernán Saavedra | Decisiones metodológicas | Se documentaron las decisiones iniciales del proyecto. |
 | 10-12-2026 | Hernán Saavedra | Matriz de trazabilidad | Se estableció la correspondencia prevista entre los 13 criterios de la rúbrica y los entregables. |
+
+| 12-12-2026 | Hernán Saavedra | Revisión técnica y metodológica del aporte de Lenin mediante PR #2. |
+| 12-12-2026 | Hernán Saavedra | Validación independiente del notebook de Rodrigo mediante PR #3 y nbconvert. |
+| 12-12-2026 | Hernán Saavedra | Creación de la rama f1-integracion para consolidar los aportes del equipo. |
+| 12-12-2026 | Hernán Saavedra | Unificación de pregunta analítica y objetivos entre informe y notebook. |
+| 12-12-2026 | Hernán Saavedra | Incorporación de evidencia sobre constantes, identificador y 30 predictores candidatos. |
+| 12-12-2026 | Hernán Saavedra | Ejecución completa del notebook integrado: 18 celdas, 7 de código y 0 errores. |
+| 12-12-2026 | Hernán Saavedra | Armonización del flujo KDD entre notebook, informe y diagrama metodológico. |
+| 12-12-2026 | Hernán Saavedra | Actualización de conclusiones y consolidación preliminar de 11 referencias bibliográficas APA 7. |
